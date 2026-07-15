@@ -1,0 +1,958 @@
+/* RESET & BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    max-width: 100%; /* PENGAMAN: Mencegah elemen apa pun melar melebihi layar */
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(180deg, #0D0C13 0%, #060021 100%);
+    background-attachment: fixed;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+    width: 100vw;       /* Mengunci lebar body pas seukuran layar browser */
+    overflow-x: hidden; /* SAKTI: Memotong dan menyembunyikan semua konten yang meluber ke kanan */
+}
+
+/* HERO SECTION */
+#hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 0;
+}
+
+/* Kontainer Utama (Membatasi lebar maksimal agar konsisten di semua layar) */
+.hero-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end; /* Memaksa elemen kiri & kanan sejajar di bagian bawah */
+    gap: 40px;
+}
+
+/* KOLOM KIRI */
+.hero-left {
+    width: 50%;
+}
+
+.hero-left h3 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.hero-left h1 {
+    font-size: 62px;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.hero-left span {
+    color: #7456FF;
+}
+
+.hero-left h4 {
+    font-weight: 400;
+    color: #BEBEBE;
+    margin-bottom: 25px;
+}
+
+.line {
+    width: 80px;
+    height: 4px;
+    background: white;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+
+.hero-left p {
+    color: #C8C8C8;
+    line-height: 33px;
+    text-align: justify;
+    margin-bottom: 35px;
+}
+
+/* TOMBOL DI KIRI */
+.hero-button {
+    display: flex;
+    gap: 20px;
+}
+
+.hero-button a {
+    text-decoration: none;
+    font-weight: 500;
+    transition: .3s ease;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn-primary {
+    background: #7456FF;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 6px;
+}
+
+.btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(116, 86, 255, 0.4);
+}
+
+.btn-secondary {
+    border: 1px solid white;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 6px;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: #060021;
+    transform: translateY(-4px);
+}
+
+/* KOLOM KANAN */
+.hero-right {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Memaksa semua elemen di kanan merapat ke sisi kanan */
+    gap: 30px; /* Jarak antara foto dan sosial media di bawahnya */
+}
+
+/* Wrapper Area Foto */
+.image-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 420px; /* Batasi lebar maksimal foto agar proporsional */
+    aspect-ratio: 4 / 5; /* Menjaga rasio kotak pembungkus */
+}
+
+/* Shape Ungu (Di belakang) */
+.shape {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 85%;
+    z-index: 1;
+}
+
+/* Foto Profil Nissa (Dipaksa menempel di kanan bawah wrapper agar potongan pundak hilang) */
+.photo {
+    position: absolute;
+    bottom: 0;
+    right: 0; 
+    width: 85%;
+    z-index: 2;
+}
+
+/* SOSIAL MEDIA (Otomatis sejajar secara horizontal dengan tombol kiri) */
+.social {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 420px; /* Samakan lebarnya dengan image-wrapper agar sejajar lurus */
+    justify-content: flex-start; /* Posisi teks & icon dimulai dari sisi kiri bawah foto */
+    padding-left: 15px; /* Beri sedikit jarak agar pas di bawah lekukan foto */
+}
+
+.social span {
+    font-weight: 500;
+    color: #BEBEBE;
+    font-size: 16px;
+}
+
+.social-icon {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.social-icon img:hover {
+    transform: translateY(-5px);
+    filter: brightness(1.2);
+}
+
+/* ==========================
+        OFFER SECTION
+========================== */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+#offer{
+    padding:180px 0 80px;
+}
+
+.offer-title{
+    display:block;
+    width:100%;
+    max-width:580px;
+    margin:0 auto 60px;
+}
+
+/* Wrapper */
+
+/* Wrapper */
+.offer-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;       /* Kunci lebar wrapper */
+    overflow: hidden;  /* Potong overflow di tingkat wrapper */
+}
+
+/* Slider */
+.offer-slider {
+    width: 100%;
+    max-width: 1100px; /* Batasi lebar area slider di dalam container */
+    overflow: hidden;  /* WAJIB: Menyembunyikan kartu ke-4 dan ke-5 yang ada di sebelah kanan luar */
+}
+
+.offer-track{
+    display:flex;
+    gap:25px;
+    transition:0.5s ease;
+}
+
+/* Card */
+
+.offer-card{
+
+    min-width:350px;
+
+    background:#0d0828;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:20px;
+
+    padding:40px 30px;
+
+    text-align:center;
+
+    transition:0.35s ease;
+
+}
+
+.offer-card:hover{
+
+    transform:translateY(-10px);
+
+    border:1px solid #7456FF;
+
+    box-shadow:0 0 30px rgba(116,86,255,.25);
+
+}
+
+.offer-card.active{
+
+    border:1px solid #7456FF;
+
+    box-shadow:0 0 30px rgba(116,86,255,.25);
+
+}
+
+.offer-icon{
+
+    font-size:60px;
+
+    margin-bottom:20px;
+
+}
+
+.offer-card h3{
+
+    color:#7456FF;
+
+    margin-bottom:15px;
+
+    font-size:22px;
+
+}
+
+.offer-card p{
+
+    color:#bcbcbc;
+
+    line-height:28px;
+
+}
+
+/* Arrow */
+
+.slider-btn{
+
+    width:50px;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#111126;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.slider-btn:hover{
+
+    background:#7456FF;
+
+}
+
+/* Dots */
+
+.slider-dots{
+
+    margin-top:35px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:12px;
+
+}
+
+.dot{
+
+    width:35px;
+
+    height:5px;
+
+    border-radius:10px;
+
+    background:#7b7b7b;
+
+}
+
+.dot.active{
+
+    background:#7456FF;
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .offer-card{
+        min-width:100%;
+    }
+
+    .slider-btn{
+        display:none;
+    }
+
+}
+
+/* ===========================
+        PROJECT SECTION
+=========================== --> */
+
+#projects {
+    padding: 190px 0 100px;
+}
+
+/* Kotak pembungkus untuk menaruh gambar bg1.png di latar belakang */
+.section-title-wrap {
+    width: 100%;
+    max-width: 700px;
+    height: 150px;
+    margin: 0 auto 80px;
+    background: url('../assets/images/bg1.png') no-repeat center center;
+    background-size: contain; /* Memastikan gambar transparan tidak terpotong */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-title {
+    text-align: center;
+}
+
+/* Judul putih utama yang menumpuk di atas background transparan */
+.section-title h2 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #ffffff;
+    letter-spacing: 0.3px;
+    margin: 0;
+}
+
+.section-title span {
+    color: #ffffff; /* Sesuai figma, teksnya full putih polos */
+}
+
+/* Container list card ke bawah */
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; 
+}
+
+/* Card Horizontal */
+.project-card {
+    background: #0b071e; 
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 24px;
+    padding: 30px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    gap: 40px;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    border-color: rgba(116, 86, 255, 0.4);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(116, 86, 255, 0.1);
+}
+
+/* Bagian Kiri: Gambar */
+.project-image {
+    width: 280px;
+    height: 160px;
+    border-radius: 16px;
+    overflow: hidden;
+    flex-shrink: 0; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #140e2e;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+/* Bagian Tengah: Teks Judul */
+.project-content {
+    flex-grow: 1; 
+}
+
+.project-content h3 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* Bagian Kanan: Tombol */
+.project-action {
+    flex-shrink: 0;
+}
+
+.btn-view {
+    display: inline-block;
+    background: #7456FF;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.btn-view:hover {
+    background: #5d3dfc;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(116, 86, 255, 0.3);
+}
+
+/* RESPONSIVE LAYOUT */
+@media (max-width: 900px) {
+    .section-title-wrap {
+        background-size: 90%; /* Mengecilkan gambar background di layar HP */
+        height: 120px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .project-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 25px;
+    }
+    
+    .project-image {
+        width: 100%;
+        height: 200px;
+    }
+    
+    .project-action {
+        width: 100%;
+    }
+    
+    .btn-view {
+        display: block;
+        text-align: center;
+        width: 100%;
+    }
+}
+
+/* ===========================
+        CTA SECTION
+=========================== */
+
+.cta-card {
+    width: 100%; /* Memaksa card mengikuti lebar container pendukungnya */
+    background: #0b071e; 
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 24px;
+    padding: 40px 50px;
+    margin-top: 60px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    box-sizing: border-box; /* Menjamin padding tidak merusak ukuran luar */
+}
+/* Sisi Kiri: Teks */
+.cta-text h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.cta-text p {
+    font-size: 16px;
+    color: #a0a0a0;
+}
+
+/* Sisi Kanan: Tombol-tombol */
+.cta-buttons {
+    display: flex;
+    align-items: center;
+    gap: 16px; /* Jarak antar tombol */
+    flex-shrink: 0;
+}
+
+/* Tombol Transparan / Outline */
+.btn-outline {
+    display: inline-block;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.05);
+    transform: translateY(-2px);
+}
+
+/* Tombol Ungu Solid */
+.btn-solid {
+    display: inline-flex;
+    align-items: center;
+    background: #7456FF;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.btn-solid:hover {
+    background: #5d3dfc;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(116, 86, 255, 0.3);
+}
+
+/* RESPONSIVE (Biar rapi pas dibuka lewat Smartphone) */
+@media (max-width: 768px) {
+    .cta-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px;
+        gap: 25px;
+    }
+
+    .cta-text h2 {
+        font-size: 26px;
+    }
+
+    .cta-buttons {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn-outline, .btn-solid {
+        display: block;
+        text-align: center;
+        width: 100%;
+    }
+}
+
+/* ===========================
+        WHY HIRE ME SECTION
+=========================== */
+
+#why-hire-me {
+    padding: 80px 0; /* Memberikan jarak atas bawah yang pas */
+}
+
+.whm-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.whm-img {
+    width: 100%;
+    max-width: 1200px; /* Batas maksimal lebar mengikuti layout desktop kamu */
+    height: auto;      /* Menjaga rasio gambar tetap proporsional */
+    display: block;
+    object-fit: contain;
+}
+
+/* Responsif untuk perangkat mobile */
+@media (max-width: 768px) {
+    #why-hire-me {
+        padding: 40px 0;
+    }
+}
+
+/* ===========================
+      SKILL GRID
+=========================== */
+
+#tools-skills {
+    padding: 160px 0 80px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+    width: 100%;       /* Pastikan grid selalu mematuhi lebar container */
+}
+
+.skill-card{
+
+    background:#0b071e;
+
+    border:1px solid rgba(255,255,255,.05);
+
+    border-radius:18px;
+
+    height:170px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.skill-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#7456FF;
+
+    box-shadow:0 12px 28px rgba(116,86,255,.20);
+
+}
+
+.skill-card img{
+
+    width:55px;
+
+    height:55px;
+
+    object-fit:contain;
+
+    margin-bottom:18px;
+
+    transition:.35s;
+
+}
+
+.skill-card:hover img{
+
+    transform:scale(1.15);
+
+}
+
+.skill-card p{
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:500;
+
+}
+
+/* Tablet */
+
+@media(max-width:992px){
+
+.skills-grid{
+
+grid-template-columns:repeat(3,1fr);
+
+}
+
+}
+
+/* HP */
+
+@media(max-width:768px){
+
+.skills-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.skill-card{
+
+height:150px;
+
+}
+
+.skill-card img{
+width:45px;
+
+height:45px;
+}
+
+.skill-card p{
+font-size:14px;
+
+}
+}
+#bottom-section {
+    padding: 60px 0 100px;
+    width: 100%;
+    background: transparent;
+}
+.bottom-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.bottom-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* ==========================
+        POPUP
+========================== */
+
+.popup-overlay{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.65);
+
+backdrop-filter:blur(8px);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+opacity:0;
+
+visibility:hidden;
+
+transition:.35s;
+
+z-index:9999;
+
+}
+
+.popup-overlay.show{
+
+opacity:1;
+
+visibility:visible;
+
+}
+
+.popup-box{
+
+width:420px;
+
+max-width:90%;
+
+background:#0B071E;
+
+border:1px solid #7456FF;
+
+border-radius:20px;
+
+padding:40px;
+
+text-align:center;
+
+box-shadow:0 20px 60px rgba(0,0,0,.4);
+
+animation:popup .35s ease;
+
+}
+
+@keyframes popup{
+
+from{
+
+transform:translateY(20px) scale(.95);
+
+opacity:0;
+
+}
+
+to{
+
+transform:translateY(0) scale(1);
+
+opacity:1;
+
+}
+
+}
+
+.popup-box h2{
+
+font-size:32px;
+
+margin-bottom:20px;
+
+color:white;
+
+}
+
+.popup-box p{
+
+line-height:30px;
+
+color:#cfcfcf;
+
+margin-bottom:30px;
+
+}
+
+.popup-phone{
+
+display:inline-block;
+
+padding:14px 28px;
+
+background:#14112B;
+
+border:1px solid #7456FF;
+
+border-radius:30px;
+
+font-weight:600;
+
+margin-bottom:30px;
+
+}
+
+.popup-box button{
+
+border:none;
+
+background:#7456FF;
+
+color:white;
+
+padding:15px 45px;
+
+border-radius:10px;
+
+font-family:'Poppins',sans-serif;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.popup-box button:hover{
+
+background:#8B70FF;
+
+transform:translateY(-3px);
+
+}

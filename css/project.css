@@ -1,0 +1,565 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:#060021;
+
+color:white;
+
+}
+
+.container{
+
+width:90%;
+
+max-width:1200px;
+
+margin:auto;
+
+}
+
+.project-hero{
+
+padding:80px 0;
+
+}
+
+.back-btn{
+
+display:inline-block;
+
+margin-bottom:35px;
+
+text-decoration:none;
+
+color:white;
+
+transition:.3s;
+
+}
+
+.back-btn:hover{
+
+color:#7456FF;
+
+}
+
+.project-badge{
+
+display:inline-block;
+
+padding:8px 18px;
+
+border:1px solid #7456FF;
+
+border-radius:30px;
+
+color:#7456FF;
+
+margin-bottom:20px;
+
+}
+
+.project-hero h1{
+
+font-size:58px;
+
+margin-bottom:10px;
+
+}
+
+.project-hero h3{
+
+font-weight:400;
+
+color:#bfbfbf;
+
+margin-bottom:30px;
+
+}
+
+.tech-list{
+
+display:flex;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+margin-bottom:50px;
+
+}
+
+.tech-list span{
+
+padding:10px 22px;
+
+border-radius:30px;
+
+background:#14112b;
+
+border:1px solid #7456FF;
+
+}
+
+.hero-image{
+
+background:#0b071e;
+
+padding:25px;
+
+border-radius:20px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.35);
+
+}
+
+.hero-image img{
+
+width:100%;
+
+border-radius:15px;
+
+display:block;
+
+}
+
+.overview{
+
+padding:90px 0;
+
+}
+
+.overview h2{
+
+margin-bottom:25px;
+
+font-size:34px;
+
+}
+
+.overview p{
+
+line-height:34px;
+
+color:#d2d2d2;
+
+max-width:900px;
+
+}
+
+.project-info{
+
+padding-bottom:100px;
+
+}
+
+.project-info h2{
+
+margin-bottom:40px;
+
+font-size:34px;
+
+}
+
+.info-grid{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:25px;
+
+}
+
+.info-card{
+
+background:#0b071e;
+
+padding:35px;
+
+border-radius:20px;
+
+border:1px solid rgba(255,255,255,.08);
+
+transition:.3s;
+
+}
+
+.info-card:hover{
+
+border-color:#7456FF;
+
+transform:translateY(-5px);
+
+}
+
+.info-card h3{
+
+margin-bottom:18px;
+
+color:#7456FF;
+
+}
+
+.info-card p{
+
+line-height:30px;
+
+color:#d0d0d0;
+
+}
+
+/* ==========================
+        FEATURES
+========================== */
+
+.features{
+    padding:90px 0;
+}
+
+.features h2{
+    font-size:34px;
+    margin-bottom:45px;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+}
+
+.feature-card{
+
+    background:#0b071e;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#7456FF;
+
+    box-shadow:0 15px 35px rgba(116,86,255,.18);
+
+}
+
+.feature-icon{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+.feature-card h3{
+
+    color:#7456FF;
+
+    margin-bottom:15px;
+
+    font-size:24px;
+
+}
+
+.feature-card p{
+
+    color:#cfcfcf;
+
+    line-height:30px;
+
+} 
+
+/* ==========================
+      APPLICATION GALLERY
+========================== */
+
+.gallery{
+    padding:120px 0;
+}
+
+.gallery-title{
+    margin-bottom:70px;
+}
+
+.gallery-title h2{
+    font-size:42px;
+    margin-bottom:18px;
+    font-weight:700;
+}
+
+.gallery-title p{
+    color:#bdbdbd;
+    max-width:700px;
+    line-height:30px;
+}
+
+.gallery-category{
+    margin-bottom:90px;
+}
+
+.gallery-category h3{
+    font-size:30px;
+    color:#7456FF;
+    margin-bottom:12px;
+}
+
+.category-desc{
+    color:#bdbdbd;
+    margin-bottom:35px;
+    line-height:28px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:35px;
+}
+
+.gallery-card{
+
+    background:#0B071E;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s;
+
+}
+
+.gallery-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#7456FF;
+
+    box-shadow:0 15px 35px rgba(116,86,255,.18);
+
+}
+
+.gallery-card img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+.gallery-content{
+
+    padding:28px;
+
+}
+
+.badge{
+
+    display:inline-block;
+
+    background:#7456FF;
+
+    color:white;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    margin-bottom:15px;
+
+}
+
+.gallery-content h4{
+
+    font-size:24px;
+
+    margin-bottom:15px;
+
+}
+
+.gallery-content p{
+
+    color:#bdbdbd;
+
+    line-height:28px;
+
+}
+
+@media(max-width:768px){
+
+.gallery-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.gallery-title h2{
+
+font-size:34px;
+
+}
+
+}
+
+/* ==========================
+      TUTORIA GALLERY
+========================== */
+
+.mobile-gallery{
+
+    display:flex;
+    gap:28px;
+
+    overflow-x:auto;
+    overflow-y:hidden;
+
+    scroll-behavior:smooth;
+
+    padding:10px 5px 20px;
+
+}
+
+.mobile-gallery::-webkit-scrollbar{
+
+    height:8px;
+
+}
+
+.mobile-gallery::-webkit-scrollbar-track{
+
+    background:#14112b;
+    border-radius:20px;
+
+}
+
+.mobile-gallery::-webkit-scrollbar-thumb{
+
+    background:#7456FF;
+    border-radius:20px;
+
+}
+
+.mobile-gallery::-webkit-scrollbar-thumb:hover{
+
+    background:#8a70ff;
+
+}
+
+.phone-card{
+
+    flex:0 0 calc((100% - 84px)/4);
+
+    min-width:220px;
+
+    text-align:center;
+
+}
+
+.phone-card img{
+
+    width:100%;
+
+    border-radius:28px;
+
+    display:block;
+
+    box-shadow:0 18px 35px rgba(0,0,0,.35);
+
+    transition:.35s;
+
+}
+
+.phone-card:hover img{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 25px 45px rgba(116,86,255,.25);
+
+}
+
+.phone-card h4{
+
+    margin-top:18px;
+
+    font-size:16px;
+
+    font-weight:500;
+
+    color:#d8d8d8;
+
+}
+
+@media(max-width:768px){
+
+.phone-card{
+
+    flex:0 0 calc((100% - 28px)/2);
+
+    min-width:170px;
+
+}
+
+}
+
+.prototype-btn{
+
+margin:45px 0;
+
+}
+
+.prototype-btn a{
+
+display:inline-flex;
+
+align-items:center;
+
+justify-content:center;
+
+padding:18px 40px;
+
+background:#7456FF;
+
+color:#fff;
+
+font-family:'Poppins',sans-serif;
+
+font-size:18px;
+
+font-weight:600;
+
+text-decoration:none;
+
+border-radius:12px;
+
+transition:.3s;
+
+box-shadow:0 10px 25px rgba(116,86,255,.25);
+
+}
+
+.prototype-btn a:hover{
+
+background:#8668ff;
+
+transform:translateY(-3px);
+
+box-shadow:0 15px 35px rgba(116,86,255,.4);
+
+}
