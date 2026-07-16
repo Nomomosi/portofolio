@@ -956,3 +956,226 @@ background:#8B70FF;
 transform:translateY(-3px);
 
 }
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width:768px){
+
+#hero{
+    padding:40px 20px;
+    min-height:auto;
+}
+
+.hero-container{
+    flex-direction:column-reverse;
+    align-items:center;
+    text-align:center;
+    gap:40px;
+}
+
+.hero-left,
+.hero-right{
+    width:100%;
+}
+
+.hero-right{
+    align-items:center;
+}
+
+.image-wrapper{
+    width:100%;
+    max-width:320px;
+    margin:auto;
+}
+
+.shape,
+.photo{
+    width:100%;
+}
+
+.hero-left h3{
+    font-size:24px;
+}
+
+.hero-left h1{
+    font-size:42px;
+    line-height:1.2;
+}
+
+.hero-left h4{
+    font-size:18px;
+}
+
+.hero-left p{
+    text-align:center;
+    line-height:28px;
+    font-size:15px;
+}
+
+.line{
+    margin:25px auto;
+}
+
+.hero-button{
+    flex-direction:column;
+    gap:15px;
+}
+
+.hero-button a{
+    width:100%;
+}
+
+.social{
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding-left:0;
+    gap:15px;
+}
+
+.social-icon{
+    justify-content:center;
+}
+
+}
+
+@media(max-width:768px){
+
+#offer{
+    padding:100px 20px 60px;
+}
+
+.offer-title{
+    max-width:280px;
+}
+
+.offer-card{
+    min-width:100%;
+}
+
+.offer-card h3{
+    font-size:22px;
+}
+
+.offer-card p{
+    font-size:15px;
+}
+
+}
+
+@media(max-width:768px){
+
+#projects{
+
+padding:100px 20px 60px;
+
+}
+
+.project-card{
+
+padding:20px;
+
+}
+
+.project-content h3{
+
+font-size:22px;
+
+text-align:center;
+
+}
+
+.project-image{
+
+height:auto;
+
+}
+
+}
+
+@media(max-width:768px){
+
+#why-hire-me{
+
+padding:60px 20px;
+
+}
+
+.whm-img{
+
+width:100%;
+
+}
+
+}
+
+@media(max-width:768px){
+
+#tools-skills{
+
+padding:100px 20px 60px;
+
+}
+
+.tas-title-img{
+
+width:100%;
+
+max-width:300px;
+
+display:block;
+
+margin:auto;
+
+}
+
+}
+
+@media(max-width:768px){
+
+#bottom-section{
+
+padding:60px 20px;
+
+}
+
+.bottom-img{
+
+width:100%;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.popup-box{
+
+padding:30px 25px;
+
+}
+
+.popup-box h2{
+
+font-size:24px;
+
+}
+
+.popup-phone{
+
+font-size:14px;
+
+width:100%;
+
+}
+
+.popup-box button{
+
+width:100%;
+
+}
+
+}
+
