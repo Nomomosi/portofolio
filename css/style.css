@@ -368,12 +368,38 @@ body {
 
 @media(max-width:768px){
 
-    .offer-card{
-        min-width:100%;
+    .offer-wrapper{
+        display:block;
     }
 
     .slider-btn{
         display:none;
+    }
+
+    .offer-slider{
+        overflow-x:auto;
+        overflow-y:hidden;
+        -webkit-overflow-scrolling:touch;
+        scrollbar-width:none;
+        scroll-snap-type:x mandatory;
+    }
+
+    .offer-slider::-webkit-scrollbar{
+        display:none;
+    }
+
+    .offer-track{
+        display:flex;
+        gap:20px;
+        width:max-content;
+        transform:none !important;
+    }
+
+    .offer-card{
+        min-width:280px;
+        max-width:280px;
+        scroll-snap-align:start;
+        flex-shrink:0;
     }
 
 }

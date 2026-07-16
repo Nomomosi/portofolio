@@ -1,62 +1,74 @@
 const track = document.querySelector(".offer-track");
-
+const cards = document.querySelectorAll(".offer-card");
 const nextBtn = document.querySelector(".next");
-
 const prevBtn = document.querySelector(".prev");
 
 let currentIndex = 0;
+const gap = 25;
 
-const cardWidth = 375;
+// Desktop only
+function updateSlider() {
+
+    if (window.innerWidth <= 768) {
+        track.style.transform = "translateX(0)";
+        return;
+    }
+
+    const cardWidth = cards[0].offsetWidth + gap;
+
+    track.style.transform =
+        `translateX(-${currentIndex * cardWidth}px)`;
+
+}
 
 nextBtn.addEventListener("click", () => {
 
-    const maxIndex = 2;
+    if (window.innerWidth <= 768) return;
 
-    if(currentIndex < maxIndex){
+    const visibleCards = 3;
+    const maxIndex = cards.length - visibleCards;
 
+    if (currentIndex < maxIndex) {
         currentIndex++;
-
-        track.style.transform =
-            `translateX(-${currentIndex * cardWidth}px)`;
-
+        updateSlider();
     }
 
 });
 
 prevBtn.addEventListener("click", () => {
 
-    if(currentIndex > 0){
+    if (window.innerWidth <= 768) return;
 
+    if (currentIndex > 0) {
         currentIndex--;
-
-        track.style.transform =
-            `translateX(-${currentIndex * cardWidth}px)`;
-
+        updateSlider();
     }
 
 });
 
-function openPopup(){
+window.addEventListener("resize", updateSlider);
 
-document.getElementById("popup").classList.add("show");
+updateSlider();
 
+
+// ===========================
+// POPUP
+// ===========================
+
+function openPopup() {
+    document.getElementById("popup").classList.add("show");
 }
 
-function closePopup(){
-
-document.getElementById("popup").classList.remove("show");
-
+function closePopup() {
+    document.getElementById("popup").classList.remove("show");
 }
 
-// Klik area gelap untuk menutup popup
 window.addEventListener("click", function(e){
 
-const popup = document.getElementById("popup");
+    const popup = document.getElementById("popup");
 
-if(e.target === popup){
-
-popup.classList.remove("show");
-
-}
+    if(e.target === popup){
+        popup.classList.remove("show");
+    }
 
 });
